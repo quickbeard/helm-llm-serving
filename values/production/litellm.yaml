@@ -159,10 +159,10 @@ affinity: {}
 
 db:
   # Use an existing postgres server/cluster
-  useExisting: false
+  useExisting: true
 
   # How to connect to the existing postgres server/cluster
-  endpoint: localhost
+  endpoint: pg-cluster-rw.aiops.svc
   database: litellm
   url: postgresql://$(DATABASE_USERNAME):$(DATABASE_PASSWORD)@$(DATABASE_HOST)/$(DATABASE_NAME)
   secret:
